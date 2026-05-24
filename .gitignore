@@ -1,0 +1,8 @@
+__pycache__/
+myenv312/
+csvdata/
+test_data/
+models/
+battery_rul.ipynb
+*.log
+*.tmp
